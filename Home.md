@@ -1,6 +1,6 @@
 This is an exercise with demonstrative purposes.
 
-- [[Requirements]]]
+- [[Requirements]]
 
 - [[Design assumptions]]
 
