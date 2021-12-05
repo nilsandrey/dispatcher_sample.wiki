@@ -4,3 +4,4 @@ This is an exercise with demonstrative purposes.
 
 - [[Design assumptions]]
 
+- [[Additional information]]
